@@ -1,14 +1,3 @@
-"""
-Number Guessing Game
-Syntecxhub Internship - Week 1 Project 2
-
-Features:
-- Random number generation
-- Higher/Lower hints with attempt counting
-- Difficulty levels (range changes)
-- Replay option with best (lowest) attempts tracking
-"""
-
 import random
 
 # Stores best (lowest) attempts per difficulty for this session
